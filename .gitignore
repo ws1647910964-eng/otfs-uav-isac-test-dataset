@@ -5,3 +5,6 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Dataset binaries are distributed as GitHub Release assets.
+*.mat
